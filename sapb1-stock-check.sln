@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35222.181
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "sapb1-stock-check", "sapb1-stock-check\sapb1-stock-check.csproj", "{C928B29A-4A8C-4C7A-9A59-490B62ED1F41}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "sapb1-stock-check-api", "sapb1-stock-check-api\sapb1-stock-check-api.csproj", "{C92CF56C-774E-417C-80A0-8A7A37AC1E0D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C928B29A-4A8C-4C7A-9A59-490B62ED1F41}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C928B29A-4A8C-4C7A-9A59-490B62ED1F41}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C928B29A-4A8C-4C7A-9A59-490B62ED1F41}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C928B29A-4A8C-4C7A-9A59-490B62ED1F41}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C92CF56C-774E-417C-80A0-8A7A37AC1E0D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C92CF56C-774E-417C-80A0-8A7A37AC1E0D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C92CF56C-774E-417C-80A0-8A7A37AC1E0D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C92CF56C-774E-417C-80A0-8A7A37AC1E0D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {295C6D06-D56D-4A72-8560-509940F57B11}
+	EndGlobalSection
+EndGlobal
